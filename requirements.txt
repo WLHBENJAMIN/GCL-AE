@@ -1,6 +1,6 @@
 # Packages installed directly with pip in the environment that produced the results
-# (conda environment "sae312": Windows 64-bit, Python 3.12.4). Use Python 3.12.
-# Their dependencies are pinned in environment/sae312_pip_packages.txt.
+# (conda environment "GCL-AE": Windows 64-bit, Python 3.12.4). Use Python 3.12.
+# Their dependencies are pinned in environment/GCL-AE_pip_packages.txt.
 #
 # torch 2.3.1+cu121 is the CUDA 12.1 build. On macOS, or for a CPU-only install, replace the
 # index line with  --extra-index-url https://download.pytorch.org/whl/cpu  and use torch==2.3.1.

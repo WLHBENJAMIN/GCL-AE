@@ -1,4 +1,4 @@
-# Every Python distribution in the conda environment "sae312" that produced the results
+# Every Python distribution in the conda environment "GCL-AE" that produced the results
 # (Windows 64-bit, Python 3.12.4), 81 in total, in pip-freeze format.
 #   requested  = installed directly with pip (the 14 packages in requirements.txt)
 #   conda      = installed by conda when the environment was created

@@ -1,7 +1,7 @@
-# Conda packages of the environment "sae312" (conda 26.3.2, Windows 64-bit), 21 in total.
+# Conda packages of the environment "GCL-AE" (conda 26.3.2, Windows 64-bit), 21 in total.
 # All come from the defaults channel (https://repo.anaconda.com/pkgs/main) and were installed by
-#   conda create -n sae312 python=3.12.4 -y
-# The Python packages were then installed with pip; see sae312_pip_packages.txt.
+#   conda create -n GCL-AE python=3.12.4 -y
+# The Python packages were then installed with pip; see GCL-AE_pip_packages.txt.
 #
 # Name              Version       Build               Channel/subdir
 bzip2               1.0.8         h2bbff1b_6          pkgs/main/win-64

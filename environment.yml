@@ -1,22 +1,22 @@
 # Conda environment used to produce every result in this repository.
 #
-#   Name:     sae312 (this is also the Jupyter kernel name stored in the notebooks)
+#   Name:     GCL-AE (this is also the Jupyter kernel name stored in the notebooks)
 #   System:   Windows 64-bit, conda 26.3.2
 #   Python:   3.12.4 (defaults channel, build h14ffc60_1)
 #   PyTorch:  2.3.1+cu121 (CUDA 12.1 build; runs on the CPU when no CUDA GPU is present)
 #
 # The environment was built in two steps:
-#   conda create -n sae312 python=3.12.4 -y
+#   conda create -n GCL-AE python=3.12.4 -y
 #   pip install <the 14 packages listed under "pip" below>
 #
 # Recreate it with:
 #   conda env create -f environment.yml
-#   conda activate sae312
+#   conda activate GCL-AE
 #
 # No environment variables need to be set. The full package lists (81 Python
 # distributions, 21 conda packages) are in environment/, and the Environment
 # section of README.md explains every setting.
-name: sae312
+name: GCL-AE
 channels:
   - defaults
 dependencies:

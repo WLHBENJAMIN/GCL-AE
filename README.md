@@ -257,7 +257,7 @@ In the comparisons below, the left column shows example blocks from the Spacemat
 
 ## Environment
 
-Every result in this repository was produced in a single conda environment named **`sae312`**, which is also the kernel name stored in the notebooks. [`environment.yml`](environment.yml) recreates it; the complete package lists are in [`environment/`](environment).
+Every result in this repository was produced in a single conda environment named **`GCL-AE`**, which is also the kernel name stored in the notebooks. [`environment.yml`](environment.yml) recreates it; the complete package lists are in [`environment/`](environment).
 
 ### System
 
@@ -266,8 +266,8 @@ Every result in this repository was produced in a single conda environment named
 | Operating system | Windows, 64-bit |
 | Package managers | conda 26.3.2 (defaults channel) for Python itself; pip 26.1.1 for all Python packages |
 | Python | 3.12.4 (conda build `h14ffc60_1`) |
-| Environment created with | `conda create -n sae312 python=3.12.4 -y`, then `pip install` of the 14 packages below |
-| Jupyter | Kernel `sae312`, provided by ipykernel 7.4.0. The environment contains no Jupyter front end |
+| Environment created with | `conda create -n GCL-AE python=3.12.4 -y`, then `pip install` of the 14 packages below |
+| Jupyter | Kernel `GCL-AE`, provided by ipykernel 7.4.0. The environment contains no Jupyter front end |
 | PyTorch build | 2.3.1+cu121 (CUDA 12.1). Using the GPU needs an NVIDIA driver that supports CUDA 12.1 |
 | Devices | [`Model_GCL`](notebooks/Model_GCL.ipynb) and [`Model_GCL_inference`](notebooks/Model_GCL_inference.ipynb) run on the CPU. The four autoencoder notebooks use `cuda` when `torch.cuda.is_available()` is true and the CPU otherwise. Everything else runs on the CPU |
 
@@ -294,8 +294,8 @@ The 14 packages installed directly, with the versions used:
 
 pip added 63 dependencies, among them pyogrio 0.13.0, pyproj 3.8.0, networkx 3.7, joblib 1.6.0, threadpoolctl 3.8.0, pillow 13.0.0 and, as Windows dependencies of PyTorch, intel-openmp 2021.4.0, mkl 2021.4.0 and tbb 2021.13.1. The complete lists:
 
-- [`environment/sae312_pip_packages.txt`](environment/sae312_pip_packages.txt): all 81 Python distributions with exact versions, in pip-freeze format.
-- [`environment/sae312_conda_packages.txt`](environment/sae312_conda_packages.txt): all 21 conda packages with build strings.
+- [`environment/GCL-AE_pip_packages.txt`](environment/GCL-AE_pip_packages.txt): all 81 Python distributions with exact versions, in pip-freeze format.
+- [`environment/GCL-AE_conda_packages.txt`](environment/GCL-AE_conda_packages.txt): all 21 conda packages with build strings.
 
 These versions matter:
 
@@ -310,7 +310,7 @@ These versions matter:
 
 | Variable | Where it comes from, value and effect |
 |---|---|
-| `CONDA_PREFIX`<br>`CONDA_DEFAULT_ENV`<br>`PATH` | Set by `conda activate sae312`: the environment folder, the name `sae312`, and the environment's folders placed first on `PATH` (standard conda behaviour). |
+| `CONDA_PREFIX`<br>`CONDA_DEFAULT_ENV`<br>`PATH` | Set by `conda activate GCL-AE`: the environment folder, the name `GCL-AE`, and the environment's folders placed first on `PATH` (standard conda behaviour). |
 | `SSL_CERT_FILE`<br>`__CONDA_OPENSSL_CERT_FILE_SET` | Set by the activation script of the `openssl` conda package (`etc/conda/activate.d/openssl_activate.*`), only when `SSL_CERT_FILE` is not already set: `%CONDA_PREFIX%\Library\ssl\cacert.pem` and `1`. Removed again on deactivation. They point to HTTPS certificates; the notebooks make no network requests. |
 | `SETUPTOOLS_USE_DISTUTILS` | Not set by the project. Read by setuptools' `distutils-precedence.pth` when Python starts; defaults to `local`. No effect on the results. |
 | `CUDA_VISIBLE_DEVICES` | Not set by the project. Selects the GPUs that PyTorch can see; `-1` hides all GPUs, so the autoencoder notebooks run on the CPU. |
@@ -345,7 +345,7 @@ GCL-AE/
 ├── checkpoints/       Trained GCL models, one per seed: GCL_RS02.pth … GCL_RS92.pth
 ├── embeddings/        Block embeddings of each model and the autoencoder codes for seed 32
 ├── figures/           Figures of the paper shown in this README
-├── environment/       Complete package lists of the sae312 environment
+├── environment/       Complete package lists of the GCL-AE environment
 ├── environment.yml    Conda environment
 ├── requirements.txt   The 14 directly installed packages, pinned
 ├── CITATION.cff
@@ -354,14 +354,14 @@ GCL-AE/
 
 ### Installation
 
-With conda (recreates `sae312`):
+With conda (recreates `GCL-AE`):
 
 ```bash
 git clone https://github.com/WLHBENJAMIN/GCL-AE.git
 cd GCL-AE
 conda env create -f environment.yml
-conda activate sae312
-python -m ipykernel install --user --name sae312 --display-name sae312
+conda activate GCL-AE
+python -m ipykernel install --user --name GCL-AE --display-name GCL-AE
 ```
 
 With pip only, under Python 3.12:
@@ -372,9 +372,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-On macOS, or for a CPU-only installation, install `torch==2.3.1` from `https://download.pytorch.org/whl/cpu` instead of the CUDA build (see the comment in `requirements.txt`). To rebuild the exact Windows environment, install from `environment/sae312_pip_packages.txt` instead of `requirements.txt`.
+On macOS, or for a CPU-only installation, install `torch==2.3.1` from `https://download.pytorch.org/whl/cpu` instead of the CUDA build (see the comment in `requirements.txt`). To rebuild the exact Windows environment, install from `environment/GCL-AE_pip_packages.txt` instead of `requirements.txt`.
 
-The environment does not include a notebook front end. Open the notebooks in an editor with notebook support and select the `sae312` kernel, or run `pip install jupyterlab` and start `jupyter lab` in `notebooks/`.
+The environment does not include a notebook front end. Open the notebooks in an editor with notebook support and select the `GCL-AE` kernel, or run `pip install jupyterlab` and start `jupyter lab` in `notebooks/`.
 
 ### Running the notebooks
 
