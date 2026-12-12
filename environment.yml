@@ -1,0 +1,42 @@
+# Conda environment used to produce every result in this repository.
+#
+#   Name:     sae312 (this is also the Jupyter kernel name stored in the notebooks)
+#   System:   Windows 64-bit, conda 26.3.2
+#   Python:   3.12.4 (defaults channel, build h14ffc60_1)
+#   PyTorch:  2.3.1+cu121 (CUDA 12.1 build; runs on the CPU when no CUDA GPU is present)
+#
+# The environment was built in two steps:
+#   conda create -n sae312 python=3.12.4 -y
+#   pip install <the 14 packages listed under "pip" below>
+#
+# Recreate it with:
+#   conda env create -f environment.yml
+#   conda activate sae312
+#
+# No environment variables need to be set. The full package lists (81 Python
+# distributions, 21 conda packages) are in environment/, and the Environment
+# section of README.md explains every setting.
+name: sae312
+channels:
+  - defaults
+dependencies:
+  - python=3.12.4
+  - pip
+  - pip:
+      # CUDA 12.1 builds of PyTorch. On macOS, or for a CPU-only install, use
+      # torch==2.3.1 with https://download.pytorch.org/whl/cpu instead.
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.3.1+cu121
+      - torch-geometric==2.6.1
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - scipy==1.13.1
+      - scikit-learn==1.5.2
+      - geopandas==0.14.4
+      - shapely==2.0.7
+      - fiona==1.10.1
+      - matplotlib==3.11.2
+      - contourpy==1.2.1
+      - seaborn==0.13.2
+      - tqdm==4.70.1
+      - ipykernel==7.4.0

@@ -1,0 +1,21 @@
+# Packages installed directly with pip in the environment that produced the results
+# (conda environment "sae312": Windows 64-bit, Python 3.12.4). Use Python 3.12.
+# Their dependencies are pinned in environment/sae312_pip_packages.txt.
+#
+# torch 2.3.1+cu121 is the CUDA 12.1 build. On macOS, or for a CPU-only install, replace the
+# index line with  --extra-index-url https://download.pytorch.org/whl/cpu  and use torch==2.3.1.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1+cu121
+torch-geometric==2.6.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.5.2
+geopandas==0.14.4
+shapely==2.0.7
+fiona==1.10.1
+matplotlib==3.11.2
+contourpy==1.2.1
+seaborn==0.13.2
+tqdm==4.70.1
+ipykernel==7.4.0

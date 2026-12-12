@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the paper listed under preferred-citation."
+title: "GCL-AE: Graph Contrastive Learning with Autoencoder for urban block morphology classification"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Ziyu
+    affiliation: "School of Architecture, Southeast University"
+  - family-names: Wang
+    given-names: Linghao
+    affiliation: "Department of Architecture, National University of Singapore"
+  - family-names: Xu
+    given-names: Hao
+    affiliation: "Department of Computer Science, New Jersey Institute of Technology"
+  - family-names: Wang
+    given-names: Xiao
+    affiliation: "School of Architecture, Southeast University"
+  - family-names: Han
+    given-names: Dongqing
+    affiliation: "School of Architecture, Southeast University"
+  - family-names: Song
+    given-names: Yacheng
+    affiliation: "School of Architecture, Southeast University"
+    email: song_yc@seu.edu.cn
+repository-code: "https://github.com/WLHBENJAMIN/GCL-AE"
+license: MIT
+keywords:
+  - urban morphology
+  - urban architecture
+  - block classification
+  - graph neural networks
+  - graph contrastive learning
+  - autoencoder
+preferred-citation:
+  type: article
+  title: "From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification"
+  authors:
+    - family-names: Liu
+      given-names: Ziyu
+    - family-names: Wang
+      given-names: Linghao
+    - family-names: Xu
+      given-names: Hao
+    - family-names: Wang
+      given-names: Xiao
+    - family-names: Han
+      given-names: Dongqing
+    - family-names: Song
+      given-names: Yacheng
+  journal: "Frontiers of Architectural Research"
+  volume: 15
+  year: 2026
+  start: 2315
+  end: 2336
+  doi: "10.1016/j.foar.2025.11.004"
+  url: "https://doi.org/10.1016/j.foar.2025.11.004"
