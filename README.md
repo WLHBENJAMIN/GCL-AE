@@ -469,4 +469,4 @@ This work was supported by the National Natural Science Foundation of China (Gra
 
 ## Contact
 
-For questions about the paper, contact the corresponding author, Yacheng Song (song_yc@seu.edu.cn), School of Architecture, Southeast University. For questions about the code, please [open an issue](https://github.com/WLHBENJAMIN/GCL-AE/issues).
+Linghao Wang (Department of Architecture, National University of Singapore), e0998127@u.nus.edu.
