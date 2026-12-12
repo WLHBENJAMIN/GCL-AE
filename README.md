@@ -339,7 +339,7 @@ The variables that enter each model (12 building features, 5 block features, the
 ### Repository layout
 
 ```
-GCL-AE/
+GCL-AE_urban_form_classification/
 ├── notebooks/         16 Jupyter notebooks, one per step (run them from this folder)
 ├── data/              All shapefiles, metric tables (CSV) and per-seed results (see data/README.md)
 ├── checkpoints/       Trained GCL models, one per seed: GCL_RS02.pth … GCL_RS92.pth
@@ -357,8 +357,8 @@ GCL-AE/
 With conda (recreates `GCL-AE`):
 
 ```bash
-git clone https://github.com/WLHBENJAMIN/GCL-AE.git
-cd GCL-AE
+git clone https://github.com/WLHBENJAMIN/GCL-AE_urban_form_classification.git
+cd GCL-AE_urban_form_classification
 conda env create -f environment.yml
 conda activate GCL-AE
 python -m ipykernel install --user --name GCL-AE --display-name GCL-AE

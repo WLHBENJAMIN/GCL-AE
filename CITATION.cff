@@ -22,7 +22,7 @@ authors:
     given-names: Yacheng
     affiliation: "School of Architecture, Southeast University"
     email: song_yc@seu.edu.cn
-repository-code: "https://github.com/WLHBENJAMIN/GCL-AE"
+repository-code: "https://github.com/WLHBENJAMIN/GCL-AE_urban_form_classification"
 license: MIT
 keywords:
   - urban morphology
